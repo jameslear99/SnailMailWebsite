@@ -5,6 +5,8 @@
 export const SITE = {
   name: "Snail Mail Social",
   shortName: "Snail Mail",
+  /** Canonical public site URL — used for Open Graph absolute image URLs. */
+  url: "https://www.snailmail.social",
   tagline: "Physical social media that people actually open.",
   description:
     "Snail Mail Social turns digital posts into physical mail bundles people love to receive — and gives advertisers a smarter, trackable way to reach real audiences through print.",
