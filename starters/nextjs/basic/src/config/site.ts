@@ -12,8 +12,7 @@ export const SITE = {
     "Snail Mail Social turns digital posts into physical mail bundles people love to receive — and gives advertisers a smarter, trackable way to reach real audiences through print.",
   /** Primary contact email for support, general inquiries, privacy requests, and advertisers. */
   email: "admin@vellastories.app",
-  // App store placeholders (assets/links to be added later).
-  appStoreUrl: "#",
+  appStoreUrl: "https://apps.apple.com/us/app/snailmail-social/id6762575341",
   playStoreUrl: "#",
   company: "Snail Mail Social, Inc.",
   /** When false, advertiser login/signup is hidden; /advertisers shows a coming-soon info page. */
