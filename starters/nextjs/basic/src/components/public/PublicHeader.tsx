@@ -4,6 +4,7 @@ import { useState } from "react";
 import Link from "next/link";
 import { Logo } from "@/components/ui/Logo";
 import { Button } from "@/components/ui/Button";
+import { AppStoreBadge } from "@/components/public/AppStoreBadge";
 import { Container } from "@/components/ui/Container";
 import { PUBLIC_NAV, SITE } from "@/config/site";
 import { useAuth } from "@/lib/auth-context";
@@ -30,7 +31,8 @@ export function PublicHeader() {
           ))}
         </nav>
 
-        <div className="hidden items-center gap-2 md:flex">
+        <div className="hidden items-center gap-3 md:flex">
+          <AppStoreBadge className="[&_img]:w-[95px]" />
           {ready && user && SITE.advertiserPortalEnabled ? (
             <Button href="/dashboard" size="sm">
               Go to dashboard
@@ -47,20 +49,23 @@ export function PublicHeader() {
           ) : null}
         </div>
 
-        <button
-          className="inline-flex size-10 items-center justify-center rounded-[var(--radius)] text-foreground hover:bg-surface-muted md:hidden"
-          onClick={() => setOpen((v) => !v)}
-          aria-label="Toggle menu"
-          aria-expanded={open}
-        >
-          <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2">
-            {open ? (
-              <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
-            ) : (
-              <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />
-            )}
-          </svg>
-        </button>
+        <div className="flex items-center gap-2 md:hidden">
+          <AppStoreBadge className="[&_img]:w-[88px]" />
+          <button
+            className="inline-flex size-10 items-center justify-center rounded-[var(--radius)] text-foreground hover:bg-surface-muted"
+            onClick={() => setOpen((v) => !v)}
+            aria-label="Toggle menu"
+            aria-expanded={open}
+          >
+            <svg viewBox="0 0 24 24" className="size-5" fill="none" stroke="currentColor" strokeWidth="2">
+              {open ? (
+                <path d="M6 6l12 12M18 6L6 18" strokeLinecap="round" />
+              ) : (
+                <path d="M4 7h16M4 12h16M4 17h16" strokeLinecap="round" />
+              )}
+            </svg>
+          </button>
+        </div>
       </Container>
 
       <div

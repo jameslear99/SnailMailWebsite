@@ -1,5 +1,6 @@
 import { Container } from "@/components/ui/Container";
 import { Button } from "@/components/ui/Button";
+import { AppStoreBadge } from "@/components/public/AppStoreBadge";
 import {
   Section,
   SectionHeading,
@@ -31,15 +32,13 @@ export default function HomePage() {
         subhead={
           <p className="max-w-md text-lg leading-relaxed text-muted">
             {SITE.name} turns digital posts into beautiful printed mail bundles that friends
-            actually open — slow, tangible, and worth keeping.
+            actually open. Slow, tangible, and worth keeping.
           </p>
         }
         tagline="No spam. No junk. Mail people are excited to receive."
       >
-        <div className="flex flex-wrap gap-3">
-          <Button href={SITE.appStoreUrl} size="lg">
-            Download the app
-          </Button>
+        <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+          <AppStoreBadge />
           <Button href="/snailmail-pro" variant="outline" size="lg">
             What is SnailMail Pro?
           </Button>
@@ -71,12 +70,12 @@ export default function HomePage() {
             {
               n: "01",
               title: "Post in the app",
-              body: "Share square photos, notes, and updates with friends and family — just like a normal feed.",
+              body: "Share square photos, notes, and updates with friends and family, just like a normal feed.",
             },
             {
               n: "02",
               title: "We bundle & print",
-              body: "Posts become a printed bundle on a regular cadence — personal, premium, and physical.",
+              body: "On a regular schedule, posts become a printed bundle you can hold onto.",
             },
             {
               n: "03",
@@ -108,10 +107,8 @@ export default function HomePage() {
           </div>
           <div className="flex flex-col items-center gap-8 sm:flex-row lg:flex-col xl:flex-row xl:items-end">
             <SnailArtComposite setId={HOME_SNAIL_PLACEMENTS.cta} size={160} />
-            <div className="flex flex-wrap gap-3">
-              <Button href={SITE.appStoreUrl} size="lg">
-                Download the app
-              </Button>
+            <div className="flex flex-col gap-4 sm:flex-row sm:flex-wrap sm:items-center">
+              <AppStoreBadge />
               <Button href="/snailmail-pro" variant="secondary" size="lg">
                 SnailMail Pro
               </Button>
