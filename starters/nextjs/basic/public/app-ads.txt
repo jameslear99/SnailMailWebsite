@@ -1,0 +1,5 @@
+# Snail Mail Social authorized digital sellers (IAB app-ads.txt)
+# Publisher ID: pub-2272073145597354
+# Must remain at https://snailmail.social/app-ads.txt (and the apex/www host
+# listed as the developer website in App Store / Google Play).
+google.com, pub-2272073145597354, DIRECT, f08c47fec0942fa0
