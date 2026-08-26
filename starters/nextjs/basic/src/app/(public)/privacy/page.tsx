@@ -12,7 +12,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      lastUpdated="July 17, 2026"
+      lastUpdated="August 25, 2026"
       intro={`This Privacy Policy describes how ${SITE.company} ("Snail Mail Social," "we," "us," or "our") collects, uses, stores, shares, and protects information when you use the Snail Mail Social mobile app, SnailMail Pro, this website (${SITE.name}), and (when available) the advertiser portal. It includes specific disclosures about data we receive from Google when you choose to sign in with Google.`}
       sections={[
         {
@@ -123,6 +123,16 @@ export default function PrivacyPage() {
             "Advertisers never receive individual user data; they see only aggregated, anonymized audience estimates. We enforce a minimum audience threshold so targeting cannot be used to identify specific individuals.",
             "We use profile attributes to match family-friendly ads to relevant audiences. We do not allow specific targeting of minors.",
             "Users may opt out of personalized advertising. Opted-out users are excluded from personalized targeting, though they may still receive non-targeted, family-friendly ads.",
+          ],
+        },
+        {
+          heading: "Digital ads in the mobile app (Google AdMob)",
+          body: [
+            "The Snail Mail Social iOS and Android apps may show digital ads from Google AdMob while you open mail, typically about one sponsored card for every five postcards.",
+            "To serve these ads, we use the Google Mobile Ads SDK and Google’s User Messaging Platform. Depending on your region, you may see a consent message and (on iOS) Apple’s App Tracking Transparency prompt. You can change ad privacy choices later in Privacy & delivery when Google requires an in-app privacy options entry point.",
+            "Google and participating ad partners may collect or receive device identifiers (including IDFA on iOS if you allow tracking), IP address, approximate location, device and ad interaction data, and similar information to provide, measure, and personalize ads, detect fraud, and comply with law. This processing is governed by Google’s policies in addition to this Privacy Policy. See Google’s advertising privacy resources at https://policies.google.com/privacy and https://policies.google.com/technologies/ads.",
+            "We do not use Google Sign-In profile data to personalize AdMob ads.",
+            "We publish an IAB app-ads.txt file at https://snailmail.social/app-ads.txt so ad platforms can verify that Google is authorized to sell digital ads for our apps.",
           ],
         },
         {
