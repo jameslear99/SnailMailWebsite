@@ -12,7 +12,7 @@ export default function PrivacyPage() {
   return (
     <LegalPage
       title="Privacy Policy"
-      lastUpdated="August 25, 2026"
+      lastUpdated="December 15, 2026"
       intro={`This Privacy Policy describes how ${SITE.company} ("Snail Mail Social," "we," "us," or "our") collects, uses, stores, shares, and protects information when you use the Snail Mail Social mobile app, SnailMail Pro, this website (${SITE.name}), and (when available) the advertiser portal. It includes specific disclosures about data we receive from Google when you choose to sign in with Google.`}
       sections={[
         {
@@ -30,7 +30,7 @@ export default function PrivacyPage() {
             "Content you create in the app (posts, messages, photos, and preferences).",
             "Snail pal and in-app progress data (such as snail customization, XP, and unlocks).",
             "Device and usage information needed to operate, secure, and improve the service (such as device type, app version, and general usage events).",
-            "Subscription and purchase status for SnailMail Pro (via Apple App Store, Google Play, and RevenueCat). We do not receive your full payment card number from app stores.",
+            "Subscription and purchase status for SnailMail Pro (via Stripe for new subscriptions; legacy Apple App Store / Google Play / RevenueCat subscribers until those store subscriptions expire). We do not store full payment card numbers.",
             "Advertiser business details, campaign data, and billing identifiers when you use the advertiser portal.",
           ],
         },
@@ -67,7 +67,7 @@ export default function PrivacyPage() {
             "Google Firebase (authentication, database, storage, and hosting infrastructure) to authenticate users and store account data securely.",
             "Print and mail fulfillment partners, only to the extent necessary to print and deliver physical mail you request. We do not share your Google sign-in credentials with fulfillment partners.",
             "Payment processors such as Stripe for advertiser billing. Stripe receives billing and business information for advertiser accounts, not Google OAuth tokens or Google profile data used for consumer sign-in.",
-            "Apple, Google, and RevenueCat to validate SnailMail Pro subscription status. These providers receive purchase identifiers needed to confirm entitlements, not Google OAuth tokens.",
+            "Stripe (for new SnailMail Pro subscriptions) and, for legacy store subscribers, Apple, Google, and RevenueCat to validate subscription status. These providers receive the billing identifiers needed to confirm physical-mail entitlement, not Google OAuth tokens.",
             "Law enforcement or other parties when required by law, to protect rights and safety, or to respond to valid legal process.",
             "We do not transfer or disclose Google user data to third parties for their independent advertising, marketing, or data-broker purposes.",
           ],
@@ -83,8 +83,10 @@ export default function PrivacyPage() {
         {
           heading: "SnailMail Pro subscriptions",
           body: [
-            "SnailMail Pro purchases are processed by Apple or Google through in-app purchase. RevenueCat helps us link subscription status to your Snail Mail Social account.",
-            "We receive subscription status, product identifiers, and transaction metadata needed to grant physical-mail entitlements. Payment credentials are handled by the app store, not by us.",
+            "SnailMail Pro is a subscription for physical mail only (monthly printed envelopes). New purchases are processed by Stripe. Legacy App Store / Google Play subscriptions remain valid until they expire; RevenueCat may still link those legacy purchases to your account.",
+            "Where required, sales tax, VAT, or similar taxes may be calculated and collected by Stripe Tax using the billing address you provide at checkout. We receive subscription status, product identifiers, and transaction metadata needed to grant physical-mail entitlement. Payment credentials are handled by Stripe or the app store, not stored by us as full card numbers. Billing support: " +
+              SITE.email +
+              ".",
           ],
         },
         {
@@ -139,7 +141,9 @@ export default function PrivacyPage() {
           heading: "Payment processing",
           body: [
             "Advertiser payments are processed by Stripe. We do not store full card numbers; payment credentials are handled by Stripe in accordance with their terms and security standards.",
-            "SnailMail Pro subscriptions are processed by Apple or Google. Refund and billing inquiries for subscriptions should be directed to the app store where you purchased.",
+            "For Stripe-billed SnailMail Pro subscriptions, contact " +
+              SITE.email +
+              ". Legacy App Store or Google Play subscriptions follow that store’s refund policies.",
           ],
         },
         {
