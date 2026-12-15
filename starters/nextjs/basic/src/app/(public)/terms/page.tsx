@@ -26,7 +26,7 @@ export default function TermsPage() {
           heading: "The mobile app and SnailMail Pro",
           body: [
             "Snail Mail Social lets you create digital posts, connect with friends, collect a virtual snail pal, and (with SnailMail Pro) receive selected friend posts as physical mail at the mailing address you provide.",
-            "SnailMail Pro is an optional subscription for physical mail only (a monthly printed envelope of friends’ posts). It does not unlock extra digital app features. New subscriptions are purchased in the app through Stripe. Legacy App Store / Google Play subscriptions remain valid until they expire. Physical mail delivery depends on a valid US mailing address and our print and mail partners.",
+            "SnailMail Pro is an optional subscription for physical mail only (a monthly printed envelope of friends’ posts). It does not unlock extra digital app features. Subscriptions are purchased and managed in the app through Stripe. We no longer sell Pro through the App Store or Google Play. Physical mail delivery depends on a valid US mailing address and our print and mail partners.",
             "Your mailing address is used only to fulfill physical mail you request or receive through SnailMail Pro. Friends and other users do not see your mailing address.",
           ],
         },
@@ -66,10 +66,10 @@ export default function TermsPage() {
         {
           heading: "Payments",
           body: [
-            "New SnailMail Pro subscriptions are processed by Stripe. Applicable sales tax or similar taxes may be added at checkout via Stripe Tax. Legacy consumer subscriptions purchased through Apple or Google remain under those stores until they expire. Advertiser payments, when available, are also processed by Stripe (separate Products/Prices from Pro). We do not store full payment card numbers.",
-            "Stripe-billed Pro refunds and billing questions: " +
+            "SnailMail Pro subscriptions are processed by Stripe. Applicable sales tax or similar taxes may be added at checkout via Stripe Tax. Advertiser payments, when available, are also processed by Stripe (separate Products/Prices from Pro). We do not store full payment card numbers.",
+            "Pro refunds and billing questions: " +
               SITE.email +
-              ". Legacy App Store / Play refunds follow the store where you purchased. Advertiser billing disputes should also be sent to " +
+              ". Older App Store / Play purchases (if any) follow that store’s refund policies until they end. Advertiser billing disputes should also be sent to " +
               SITE.email +
               ".",
           ],

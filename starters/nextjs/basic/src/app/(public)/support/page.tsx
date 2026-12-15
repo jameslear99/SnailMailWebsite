@@ -26,7 +26,7 @@ const SUPPORT_FAQS: { q: string; a: string }[] = [
   },
   {
     q: "How do I cancel SnailMail Pro?",
-    a: "New SnailMail Pro subscriptions are billed through Stripe — open the app → Settings → Subscription and use Manage subscription (billing portal), or email admin@vellastories.app. If you subscribed through the Apple App Store or Google Play before the Stripe switch, cancel in that store’s subscription settings until it expires.",
+    a: "SnailMail Pro is billed through Stripe — open the app → Settings → Subscription and use Manage subscription (Stripe billing portal), or email admin@vellastories.app. If an older App Store or Google Play plan is still renewing on your device account, cancel that renewal in Apple/Google subscription settings; we no longer sell Pro through the stores.",
   },
   {
     q: "I didn't receive my physical mail. What should I do?",
@@ -143,10 +143,10 @@ export default function SupportPage() {
               .
             </p>
             <p>
-              <strong className="font-medium text-foreground">Subscriptions:</strong> Stripe-billed
-              SnailMail Pro is managed in the app (Settings → Subscription) or via{" "}
-              {SITE.email}. Legacy App Store / Google Play subscriptions are canceled in that
-              store&apos;s settings.
+              <strong className="font-medium text-foreground">Subscriptions:</strong> SnailMail Pro
+              is Stripe-only — manage in the app (Settings → Subscription → billing portal) or via{" "}
+              {SITE.email}. If an older store plan is still charging, cancel that renewal in
+              Apple/Google account subscription settings.
             </p>
           </div>
         </div>
