@@ -48,12 +48,12 @@ const PRO_PERKS = [
   {
     title: "Physical delivery",
     description:
-      "Friend posts become real printed mail in a real envelope. SnailMail Pro is the subscription for people who want the ritual, not just the feed.",
+      "Friend posts become a monthly printed envelope in your real mailbox. SnailMail Pro pays for print and postage — nothing else.",
   },
   {
-    title: "Digital + physical",
+    title: "Digital stays free",
     description:
-      "You still get every post in the app. Pro adds the printed layer: mail you can open, share at the table, and save in a drawer.",
+      "Everyone can still send and receive posts in the app. Pro only adds the printed layer you can open, share at the table, and keep.",
   },
   {
     title: "Private by design",
@@ -61,19 +61,17 @@ const PRO_PERKS = [
       "Your mailing address never appears to friends. We share it only with our print-and-mail partner to deliver your bundles.",
   },
   {
-    title: "Snail rewards",
+    title: "Cancel anytime",
     description:
-      "Scan the QR when mail arrives to earn XP, level up your snail, and unlock accessories. Physical mail becomes part of the game.",
+      "Manage billing in the app via Stripe. After you cancel, new friend posts simply won’t be queued for print; digital mail continues.",
   },
 ] as const;
 
 const FREE_VS_PRO = [
   { label: "Send & receive posts in the app", free: true, pro: true },
   { label: "Friend feed & snail pals", free: true, pro: true },
-  { label: "Printed posts in your mailbox", free: false, pro: true },
-  { label: "Physical envelopes from friends", free: false, pro: true },
-  { label: "XP when you open physical mail", free: false, pro: true },
-  { label: "Exclusive snail accessories", free: false, pro: true },
+  { label: "Monthly printed envelope of friends’ posts", free: false, pro: true },
+  { label: "USPS delivery to your mailbox", free: false, pro: true },
 ] as const;
 
 const FAQ = [
@@ -82,16 +80,20 @@ const FAQ = [
     a: "Anyone with a verified US mailing address in the SnailMail app. International physical delivery isn't available yet.",
   },
   {
+    q: "What does Pro include?",
+    a: "SnailMail Pro is for physical mail only — a monthly printed envelope of friends’ posts sent to your mailbox. Digital send and receive stay free for everyone; Pro does not unlock extra in-app features.",
+  },
+  {
     q: "How often does mail arrive?",
     a: "Bundles go out on a regular print cadence when friends have posted. You'll see timing and status in the app. Think weeks, not minutes.",
   },
   {
     q: "Do my friends need Pro too?",
-    a: "No. Friends post normally. Your Pro subscription is what unlocks physical delivery of their posts to your mailbox.",
+    a: "No. Friends post normally. Your Pro subscription is what queues their posts for print to your mailbox.",
   },
   {
-    q: "Can I cancel anytime?",
-    a: "Yes. Manage SnailMail Pro in the app. You'll keep digital access; new friend posts simply won't be queued for print after your subscription ends.",
+    q: "How do I pay and cancel?",
+    a: "New subscriptions are billed through Stripe in the SnailMail app (card / Apple Pay / Google Pay where available). Manage or cancel in Settings → Subscription. Support: admin@vellastories.app. Existing App Store or Google Play subscriptions remain valid until they expire.",
   },
 ] as const;
 

@@ -12,7 +12,7 @@ export default function TermsPage() {
   return (
     <LegalPage
       title="Terms of Service"
-      lastUpdated="July 17, 2026"
+      lastUpdated="December 15, 2026"
       intro={`These Terms of Service ("Terms") govern your use of ${SITE.name} — including the mobile app, SnailMail Pro subscription, this website, and (when available) the advertiser portal — operated by ${SITE.company}. By using Snail Mail Social you agree to these Terms.`}
       sections={[
         {
@@ -26,7 +26,7 @@ export default function TermsPage() {
           heading: "The mobile app and SnailMail Pro",
           body: [
             "Snail Mail Social lets you create digital posts, connect with friends, collect a virtual snail pal, and (with SnailMail Pro) receive selected friend posts as physical mail at the mailing address you provide.",
-            "SnailMail Pro is an optional subscription purchased through the Apple App Store or Google Play (processed by RevenueCat). Subscription terms, pricing, renewal, and cancellation are governed by the applicable app store and the in-app purchase flow. Physical mail delivery depends on a valid mailing address and our print and mail partners.",
+            "SnailMail Pro is an optional subscription for physical mail only (a monthly printed envelope of friends’ posts). It does not unlock extra digital app features. New subscriptions are purchased in the app through Stripe. Legacy App Store / Google Play subscriptions remain valid until they expire. Physical mail delivery depends on a valid US mailing address and our print and mail partners.",
             "Your mailing address is used only to fulfill physical mail you request or receive through SnailMail Pro. Friends and other users do not see your mailing address.",
           ],
         },
@@ -66,8 +66,10 @@ export default function TermsPage() {
         {
           heading: "Payments",
           body: [
-            "Consumer subscriptions are handled by Apple or Google through in-app purchase. Advertiser payments, when available, are processed by Stripe. We do not store full payment card numbers.",
-            "Refunds for app subscriptions follow the policies of the app store through which you purchased. Advertiser billing disputes should be sent to " +
+            "New SnailMail Pro subscriptions are processed by Stripe. Legacy consumer subscriptions purchased through Apple or Google remain under those stores until they expire. Advertiser payments, when available, are also processed by Stripe (separate Products/Prices from Pro). We do not store full payment card numbers.",
+            "Stripe-billed Pro refunds and billing questions: " +
+              SITE.email +
+              ". Legacy App Store / Play refunds follow the store where you purchased. Advertiser billing disputes should also be sent to " +
               SITE.email +
               ".",
           ],
