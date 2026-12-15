@@ -84,7 +84,7 @@ export default function PrivacyPage() {
           heading: "SnailMail Pro subscriptions",
           body: [
             "SnailMail Pro is a subscription for physical mail only (monthly printed envelopes). New purchases are processed by Stripe. Legacy App Store / Google Play subscriptions remain valid until they expire; RevenueCat may still link those legacy purchases to your account.",
-            "We receive subscription status, product identifiers, and transaction metadata needed to grant physical-mail entitlement. Payment credentials are handled by Stripe or the app store, not stored by us as full card numbers. Billing support: " +
+            "Where required, sales tax, VAT, or similar taxes may be calculated and collected by Stripe Tax using the billing address you provide at checkout. We receive subscription status, product identifiers, and transaction metadata needed to grant physical-mail entitlement. Payment credentials are handled by Stripe or the app store, not stored by us as full card numbers. Billing support: " +
               SITE.email +
               ".",
           ],

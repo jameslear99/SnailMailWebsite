@@ -66,7 +66,7 @@ export default function TermsPage() {
         {
           heading: "Payments",
           body: [
-            "New SnailMail Pro subscriptions are processed by Stripe. Legacy consumer subscriptions purchased through Apple or Google remain under those stores until they expire. Advertiser payments, when available, are also processed by Stripe (separate Products/Prices from Pro). We do not store full payment card numbers.",
+            "New SnailMail Pro subscriptions are processed by Stripe. Applicable sales tax or similar taxes may be added at checkout via Stripe Tax. Legacy consumer subscriptions purchased through Apple or Google remain under those stores until they expire. Advertiser payments, when available, are also processed by Stripe (separate Products/Prices from Pro). We do not store full payment card numbers.",
             "Stripe-billed Pro refunds and billing questions: " +
               SITE.email +
               ". Legacy App Store / Play refunds follow the store where you purchased. Advertiser billing disputes should also be sent to " +
