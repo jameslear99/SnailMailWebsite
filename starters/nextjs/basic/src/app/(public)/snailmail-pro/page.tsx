@@ -93,7 +93,7 @@ const FAQ = [
   },
   {
     q: "How do I pay and cancel?",
-    a: "New subscriptions are billed through Stripe in the SnailMail app (card / Apple Pay / Google Pay where available). Manage or cancel in Settings → Subscription. Support: admin@vellastories.app. Existing App Store or Google Play subscriptions remain valid until they expire.",
+    a: "SnailMail Pro is billed through Stripe in the SnailMail app (card / Apple Pay / Google Pay where available via Stripe Payment Sheet). Manage or cancel in Settings → Subscription (Stripe billing portal). Support: admin@vellastories.app. We no longer sell Pro through the App Store or Google Play.",
   },
 ] as const;
 
